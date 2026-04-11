@@ -12,3 +12,15 @@ function setGradient() {
 
 // color1.addEventListener("input", setGradient);
 // color2.addEventListener("input", setGradient);
+
+let Mapvalue = {
+  addPayment: "Call",
+  kycMethod: "Verify",
+  verifyCard: "Check",
+};
+
+function getMapValue(key) {
+  return Mapvalue[key];
+  7948894944;
+  KKBK0001758;
+}
